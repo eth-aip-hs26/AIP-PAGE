@@ -232,11 +232,36 @@ h3 { font-size: 1.3125rem; line-height: 1.3; font-weight: 600; letter-spacing: -
   white-space: nowrap;
 }
 
-/* A project card that has a page: the whole card is the link. */
-a.project-card { height: 100%; color: var(--text); transition: transform 0.2s ease, box-shadow 0.2s ease; }
-a.project-card:hover { transform: translateY(-2px); box-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 12px 32px rgb(0 0 0 / 0.09); }
-.project-card .badge-ready { background: color-mix(in srgb, var(--tint) 14%, transparent); color: var(--tint); }
-@media (prefers-reduced-motion: reduce) { a.project-card { transition: none; } a.project-card:hover { transform: none; } }
+/* A project's document (its report), shown in its card: icon, title, format and date. */
+.doc-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 14px 10px 10px;
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.2s ease;
+}
+.doc-link:hover { background: var(--accent-tint); }
+.doc-link:hover .doc-title { color: var(--accent); }
+.doc-icon {
+  display: inline-flex;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  background: var(--accent-tint);
+}
+.doc-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.doc-text { display: flex; flex-direction: column; line-height: 1.35; }
+.doc-title { font-weight: 600; font-size: 0.9375rem; }
+.doc-meta { color: var(--text-2); font-size: 0.8125rem; }
+@media (prefers-reduced-motion: reduce) { .doc-link { transition: none; } }
 
 @media (prefers-contrast: more) {
   :root { --text-2: var(--text); --separator: var(--text-3); }
