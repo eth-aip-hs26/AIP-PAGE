@@ -4,7 +4,7 @@ The website of AI-Project (AIP), HS 2026: https://eth-aip-hs26.github.io/AIP-PAG
 
 | Path | What | Who sees it |
 |------|------|-------------|
-| `hub/` → `/` | the public hub: the four projects (previews coming soon; later one page per weekend and project) | everyone |
+| `hub/` → `/` | the public hub: the four projects, each with its own page once it has something to show (so far `hub/openclaw/`) | everyone |
 | `team/` → `/team/` | the TA team's meeting place, built with [meeting-engine](https://github.com/ElisejOrsini/meeting-engine/blob/v0.9.5/docs/private-course.md) | signed-in team members only |
 
 This repository is public. It holds the public hub and the meeting place's
@@ -21,6 +21,14 @@ fonts or scripts from a CDN, and no embeds. A script from elsewhere could read
 the team's sign-in. Libraries are fine when they are copied into this
 repository and served from here. Keep the page's Content-Security-Policy
 (in `hub/index.html`) strict.
+
+## Project reports
+
+A project's public report is a copy of the PDF from that project's private
+repository, e.g. `hub/openclaw/openclaw-report.pdf` from
+`aip-pa-project/reports/oc-report/oc-report.pdf`. Only the PDF is public, never
+the private repository. To update it: copy the new PDF over the old one, change
+the version date on the project page (`hub/openclaw/index.html`), and push.
 
 ## Deploying
 
