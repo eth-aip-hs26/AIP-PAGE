@@ -27,8 +27,9 @@ repository and served from here. Keep the page's Content-Security-Policy
 A project's public report is a copy of the PDF from that project's private
 repository, e.g. `hub/reports/openclaw-report.pdf` from
 `aip-pa-project/reports/oc-report/oc-report.pdf`. Only the PDF is public, never
-the private repository. The project's card on the home page links straight to
-it. To update it: copy the new PDF over the old one and push.
+the private repository. The project's card on the home page links to it, with
+the report's date. To update it: copy the new PDF over the old one, change the
+date in the card (`hub/index.html`), and push.
 
 ## Deploying
 
