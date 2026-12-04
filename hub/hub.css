@@ -151,6 +151,10 @@ h1 {
 .event-facts dt { width: 4.5rem; flex: none; color: var(--text-2); }
 .event-facts dd { margin: 0; font-weight: 600; }
 .event-facts a { text-decoration: underline; text-underline-offset: 3px; }
+/* After the event: recording and slides, side by side on wide screens. */
+.event-docs { margin-top: 20px; display: grid; gap: 10px; }
+.event-docs .doc-link { background: var(--bg); }
+@media (min-width: 640px) { .event-docs { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; } }
 /* Wider screens: the three facts side by side, label above value. */
 @media (min-width: 640px) {
   .event-card { padding: 28px; margin-top: 72px; }
