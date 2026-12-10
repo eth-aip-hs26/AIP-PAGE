@@ -34,4 +34,6 @@ date in the card (`hub/index.html`), and push.
 ## Deploying
 
 Every push to `main` publishes the site (`.github/workflows/deploy.yml`).
+After changing `hub/hub.css`, also change the date in `hub.css?v=…` in
+`hub/index.html`, so browsers load the new styles instead of an old copy.
 Updating the meeting place: change the engine version (`@v0.9.5`) there.

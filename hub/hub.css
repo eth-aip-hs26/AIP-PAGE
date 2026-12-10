@@ -156,7 +156,7 @@ h1 {
 .event-docs .doc-link { background: var(--bg); }
 @media (min-width: 640px) { .event-docs { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; } }
 @media (min-width: 900px) { .event-docs { grid-template-columns: repeat(3, 1fr); } }
-.event-card > p.event-note { margin-top: 16px; font-size: 0.9375rem; }
+.event-card > p.event-note { margin-top: 20px; font-size: 0.9375rem; }
 .event-note a { text-decoration: underline; text-underline-offset: 3px; }
 /* Wider screens: the three facts side by side, label above value. */
 @media (min-width: 640px) {
