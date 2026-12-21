@@ -5,7 +5,7 @@ The website of AI-Project (AIP), HS 2026: https://eth-aip-hs26.github.io/AIP-PAG
 | Path | What | Who sees it |
 |------|------|-------------|
 | `hub/` → `/` | the public hub: the four projects; a project's card links straight to its report once it is out (`hub/reports/`) | everyone |
-| `team/` → `/team/` | the TA team's meeting place, built with [meeting-engine](https://github.com/ElisejOrsini/meeting-engine/blob/v0.9.5/docs/private-course.md) | signed-in team members only |
+| `team/` → `/team/` | the TA team's meeting place, built with [meeting-engine](https://github.com/ElisejOrsini/meeting-engine/blob/v0.10.0/docs/private-course.md) | signed-in team members only |
 
 This repository is public. It holds the public hub and the meeting place's
 settings (`team/course.yml`), **never meeting content**: meetings, the team
@@ -36,4 +36,4 @@ date in the card (`hub/index.html`), and push.
 Every push to `main` publishes the site (`.github/workflows/deploy.yml`).
 After changing `hub/hub.css`, also change the date in `hub.css?v=…` in
 `hub/index.html`, so browsers load the new styles instead of an old copy.
-Updating the meeting place: change the engine version (`@v0.9.5`) there.
+Updating the meeting place: change the engine version (`@v0.10.0`) there.
